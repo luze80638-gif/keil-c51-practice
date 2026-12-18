@@ -1,0 +1,23 @@
+﻿# Keil uVision build artifacts & user GUI state
+Objects/
+Listings/
+hex/
+*.uvgui.*
+*.obj
+*.__i
+*.lst
+*.m51
+*.hex
+*.lnp
+*.build_log.htm
+*.plg
+*.bak
+*.orc
+*.dep
+*.crf
+*.d
+*.o
+*.axf
+*.sct
+*.htm
+*.cfg
